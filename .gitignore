@@ -1,0 +1,8 @@
+/CodServerFilter.exe
+/feeds/
+*.pdb
+*.user
+__pycache__/
+.vs/
+Thumbs.db
+.DS_Store
