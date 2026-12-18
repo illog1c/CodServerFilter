@@ -2,7 +2,7 @@
 
 Choose a preferred hosting area for Call of Duty on Windows. CoD Server Filter aims to support **competitive integrity** by helping players find matches with consistent, playable latency.
 
-**[Download for Windows](https://github.com/illog1c/CodServerFilter/releases/latest/download/CodServerFilter.exe)** · [Release notes and checksums](https://github.com/illog1c/CodServerFilter/releases/latest) · [Build from source](#build-from-source)
+**[Download for Windows](https://raw.githubusercontent.com/illog1c/CodServerFilter/8fea57813bcd2f4a23ab61208767bfbbc9be9bd6/dist/CodServerFilter.exe)** · [SHA-256](https://raw.githubusercontent.com/illog1c/CodServerFilter/8fea57813bcd2f4a23ab61208767bfbbc9be9bd6/dist/CodServerFilter.exe.sha256) · [Release notes](https://github.com/illog1c/CodServerFilter/releases/latest) · [Build from source](#build-from-source)
 
 ![CoD Server Filter with Milan selected on the Europe map and the filter switched off](docs/europe.png)
 
